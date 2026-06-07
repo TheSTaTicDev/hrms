@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+faster-whisper
+soundfile
+numpy
+python-multipart
+httpx
+pydantic
+# TTS options (install at least one):
+# kokoro-onnx        # fastest, needs ONNX model files
+# pyttsx3            # offline fallback
+# gTTS               # online fallback
